@@ -43,7 +43,7 @@
 #' @importFrom foreach %dopar%
 #'
 #' @export
-JPMAT <- function(R, G, metadata, fix_formula, rand_formula=NULL,
+JPMATA <- function(R, G, metadata, fix_formula, rand_formula=NULL,
                   struc_zero=TRUE, group=NULL,
                   lib_cut=0, prv_cut = 0.05, alpha=0.05,
                   p_adj_method = "BH", n_cl=4,

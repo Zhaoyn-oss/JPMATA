@@ -1,2 +1,2 @@
-# JPMAT
+# JPMATA
 Joint modeling of paired metagenomic and metatranscriptomic count data.
